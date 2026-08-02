@@ -1,0 +1,15 @@
+Generative AI Business Report
+Executive Summary
+
+The retail sales analysis generated a total revenue of 553,247.77 from 1,221 orders and 852 unique customers. The United Kingdom was the primary revenue-generating market, while Denmark recorded the highest Average Order Value. The WHITE HANGING HEART T-LIGHT HOLDER emerged as the best-performing product based on sales volume and revenue. Due to the dataset covering only December 2009 and the removal of cancellation records during data cleaning, long-term trend analysis and return analysis were limited.
+
+AI Recommendations
+Strengthen loyalty programs for repeat and high-value customers.
+Optimize inventory for high-demand products to prevent stock shortages.
+Expand marketing efforts in high-potential international markets.
+Preserve cancellation and return records for future operational analysis.
+Collect historical sales data to improve trend analysis and forecasting.
+
+Conclusion
+
+Generative AI was integrated after the SQL analysis to transform technical query outputs into executive summaries and actionable business recommendations. This demonstrates how AI can support business decision-making by converting analytical findings into management-friendly insights.
